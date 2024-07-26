@@ -60,9 +60,10 @@
 - ex) 텍스트 변경: text(main또는 sub또는 neutral)-(숫자),  배경색 변경 : bg-(main또는 sub또는 neutral)-(숫자)
 
 
-
-
 예시
  ```
-<p className="text-main-"></p>
+<p className="text-main-500"></p>
  ```
+
+
+![20240726_172612](https://github.com/user-attachments/assets/0b17e93b-d992-4646-88de-a15735ca5bfa)
