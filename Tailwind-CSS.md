@@ -31,6 +31,12 @@
 **폰트 사이즈** 
 
 - 필요한 폰트사이즈의 클래스명으로 변경하여 사용하시면 됩니다.
+
+예시
+```
+ <p className="text-h1"></p>
+ ```
+
 - ->  ex) text-(h1/h2/h3/h4...........)
 
         h1: ['60px', { lineHeight: '135%', letterSpacing: '-1%' }],
@@ -50,10 +56,6 @@
         caption1: ['14px', { lineHeight: '150%', letterSpacing: '-1%' }],
         caption2: ['12px', { lineHeight: '150%', letterSpacing: '-1%' }]
 
-예시
-```
- <p className="text-h1"></p>
- ```
 
 ###  컬러
 -  클레스명 추가하여 사용하시면 됩니다.
