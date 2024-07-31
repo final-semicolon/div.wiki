@@ -57,7 +57,7 @@
 
 ###  컬러
 -  클레스명 추가하여 사용하시면 됩니다.
-- ex) 텍스트 변경: text(main또는 sub또는 neutral)-(숫자),  배경색 변경 : bg-(main또는 sub또는 neutral)-(숫자)
+- ex) 텍스트 변경: text-(main또는 sub또는 neutral)-(숫자),  배경색 변경 : bg-(main또는 sub또는 neutral)-(숫자)
 
 
 예시
